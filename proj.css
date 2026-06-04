@@ -1,0 +1,71 @@
+* {
+    margin: 0px;
+}
+
+body {
+    background-color: ghostwhite;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+ }
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ✅ each field spacing */
+div {
+    margin: 12px 0;
+}
+
+/* ✅ label alignment */
+label {
+    display: block;        /* label goes above input */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* ✅ input full width */
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* ✅ button full width */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
